@@ -97,7 +97,7 @@ def big_o_witness() -> tuple[float, int]:
       - c > 0 and n0 >= 0 (n0 is an integer)
       - 0 <= t_O(n) <= c * n^2 for ALL integers n >= n0
     """
-    # TODO (Commit 2): Return a valid (c, n0) for YOUR personalized t_O(n)
+    # TODO (Commit 2): Return a valid (c, n0) for YOUR personalized t_O(n) 
     return (8, 10)
 
 
